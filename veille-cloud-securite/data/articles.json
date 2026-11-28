@@ -1,5 +1,12 @@
 [
   {
+    "source": "The Hacker News",
+    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+    "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+    "date": "2026-11-28",
+    "month": "2026-11"
+  },
+  {
     "source": "ANSSI",
     "title": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
@@ -668,13 +675,6 @@
     "source": "The Hacker News",
     "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
     "link": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
-    "date": "2026-11-20",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Linux KVM Flaw CVE-2026-99312 Lets Guest VMs Access Host Memory on AMD Hosts",
-    "link": "https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html",
     "date": "2026-11-20",
     "month": "2026-11"
   },
