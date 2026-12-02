@@ -1,6 +1,153 @@
 [
   {
     "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Vulnérabilité dans Samba (01 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans Citrix XenServer (01 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "Cloudflare",
+    "title": "Post-quantum cryptography is still safe",
+    "link": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "Microsoft Security",
+    "title": "Threat actors use AI-assisted framework to target Linux systems",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "Microsoft Security",
+    "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+    "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+    "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+    "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+    "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+    "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+    "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+    "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+    "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+    "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+    "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+    "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+    "date": "2026-12-01",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
     "title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
     "date": "2026-11-30",
@@ -344,13 +491,6 @@
   },
   {
     "source": "ANSSI",
-    "title": "Recommandations de sécurisation des liaisons inter-sites (25 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/dur/CERTFR-2026-DUR-001/",
-    "date": "2026-11-25",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
     "title": "Multiples vulnérabilités dans les produits Mozilla (25 novembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1616/",
     "date": "2026-11-25",
@@ -490,41 +630,6 @@
     "month": "2026-11"
   },
   {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans Postfix (24 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/",
-    "date": "2026-11-24",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans les produits Elastic (24 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1614/",
-    "date": "2026-11-24",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans OpenSSL (24 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1613/",
-    "date": "2026-11-24",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Vulnérabilité dans les produits F5 (24 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1612/",
-    "date": "2026-11-24",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans Traefik (24 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1611/",
-    "date": "2026-11-24",
-    "month": "2026-11"
-  },
-  {
     "source": "The Hacker News",
     "title": "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns",
     "link": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
@@ -560,100 +665,9 @@
     "month": "2026-11"
   },
   {
-    "source": "The Hacker News",
-    "title": "2027 SOC Budget Reset: 5 Priorities to Cut Costs and Reduce Cyber Risk",
-    "link": "https://thehackernews.com/2026/11/2027-soc-budget-reset-5-priorities-to.html",
-    "date": "2026-11-24",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
-    "link": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
-    "date": "2026-11-24",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login",
-    "link": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html",
-    "date": "2026-11-24",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching",
-    "link": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
-    "date": "2026-11-24",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-    "link": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-    "date": "2026-11-24",
-    "month": "2026-11"
-  },
-  {
     "source": "Cloudflare",
     "title": "Probing DNS at Cloudflare",
     "link": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
-    "date": "2026-11-23",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
-    "link": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html",
-    "date": "2026-11-23",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
-    "link": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
-    "date": "2026-11-23",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
-    "link": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
-    "date": "2026-11-23",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
-    "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-    "date": "2026-11-23",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
-    "link": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
-    "date": "2026-11-23",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
-    "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
-    "date": "2026-11-23",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
-    "link": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html",
-    "date": "2026-11-23",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
-    "link": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html",
     "date": "2026-11-23",
     "month": "2026-11"
   },
@@ -770,23 +784,9 @@
     "month": "2026-11"
   },
   {
-    "source": "Microsoft Security",
-    "title": "Trained to betray: How post-training supply chain attacks hijack coding agents",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/",
-    "date": "2026-11-12",
-    "month": "2026-11"
-  },
-  {
     "source": "Cloudflare",
     "title": "Choosing QuePaxa, an unusual consensus algorithm",
     "link": "https://blog.cloudflare.com/choosing-quepaxa/",
-    "date": "2026-11-11",
-    "month": "2026-11"
-  },
-  {
-    "source": "Microsoft Security",
-    "title": "The global socket: how threat actors are weaponizing GSocket for stealthy C2",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2/",
     "date": "2026-11-11",
     "month": "2026-11"
   },
@@ -833,10 +833,10 @@
     "month": "2026-11"
   },
   {
-    "source": "Cloudflare",
-    "title": "4 real? Tracking exploitation and patching of eMudhra’s weak keys",
-    "link": "https://blog.cloudflare.com/emudhra-patching/",
-    "date": "2026-10-30",
+    "source": "ANSSI",
+    "title": "Incident de sécurité ciblant les contrôleurs à distance des installations de réfrigération (12 octobre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+    "date": "2026-10-12",
     "month": "2026-10"
   }
 ]
