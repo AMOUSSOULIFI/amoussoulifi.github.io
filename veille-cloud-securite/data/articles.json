@@ -1,8 +1,288 @@
 [
   {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (04 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans Xen (04 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans les produits IBM (04 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (04 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans Synology DSM (04 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (04 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans Synacor Zimbra Collaboration (04 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans Shibboleth Identity Provider (04 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans SPIP (04 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1672/",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+    "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+    "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+    "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+    "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+    "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+    "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Vulnérabilité dans FreeBSD (03 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans les produits Shibboleth (03 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans Redmine (03 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1667/",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans les produits Mitel (03 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Vulnérabilité dans les produits HPE Aruba Networking (03 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1666/",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Vulnérabilité dans Mattermost Desktop App (03 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1661/",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans Tenable Enclave Security (03 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "Cloudflare",
+    "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+    "link": "https://blog.cloudflare.com/project-quantum-leap/",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "Microsoft Security",
+    "title": "What’s new in Microsoft Security: December 2026",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
     "source": "Microsoft Security",
     "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+    "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+    "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+    "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+    "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+    "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+    "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Patches Take Weeks, Here's What to Do Until Then",
+    "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+    "date": "2026-12-03",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+    "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
     "date": "2026-12-03",
     "month": "2026-12"
   },
@@ -78,7 +358,7 @@
   },
   {
     "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+    "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
     "date": "2026-12-02",
     "month": "2026-12"
@@ -309,20 +589,6 @@
   },
   {
     "source": "ANSSI",
-    "title": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
-    "date": "2026-11-30",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Vulnérabilité dans Kaspersky Container Security (30 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
-    "date": "2026-11-30",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
     "title": "Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
     "date": "2026-11-30",
@@ -406,227 +672,10 @@
     "month": "2026-11"
   },
   {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
-    "date": "2026-11-27",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans les produits IBM (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1640/",
-    "date": "2026-11-27",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans le noyau Linux de Debian (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1638/",
-    "date": "2026-11-27",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans FreeRADIUS (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1632/",
-    "date": "2026-11-27",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1639/",
-    "date": "2026-11-27",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1636/",
-    "date": "2026-11-27",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans Synology DSM et DSM Enterprise (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1630/",
-    "date": "2026-11-27",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans MongoDB (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1633/",
-    "date": "2026-11-27",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1637/",
-    "date": "2026-11-27",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans SPIP (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1635/",
-    "date": "2026-11-27",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans SolarWinds Serv-U (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1634/",
-    "date": "2026-11-27",
-    "month": "2026-11"
-  },
-  {
     "source": "The Hacker News",
     "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
     "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
     "date": "2026-11-27",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-    "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-    "date": "2026-11-27",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-    "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-    "date": "2026-11-27",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-    "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-    "date": "2026-11-27",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-    "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-    "date": "2026-11-27",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-    "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-    "date": "2026-11-27",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Vulnérabilité dans Drupal (26 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/",
-    "date": "2026-11-26",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans les produits Tenable (26 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1625/",
-    "date": "2026-11-26",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans les produits NetApp (26 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1626/",
-    "date": "2026-11-26",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Vulnérabilité dans Mattermost Server (26 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1627/",
-    "date": "2026-11-26",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans GitLab (26 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1624/",
-    "date": "2026-11-26",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans les produits Veeam (26 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1629/",
-    "date": "2026-11-26",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans HPE Aruba Networking Airwave (26 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1628/",
-    "date": "2026-11-26",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-    "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-    "date": "2026-11-26",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-    "link": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-    "date": "2026-11-26",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-    "link": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-    "date": "2026-11-26",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-    "link": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-    "date": "2026-11-26",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-    "link": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-    "date": "2026-11-26",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-    "link": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-    "date": "2026-11-26",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
-    "link": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
-    "date": "2026-11-26",
-    "month": "2026-11"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
-    "date": "2026-11-25",
     "month": "2026-11"
   },
   {
@@ -647,41 +696,6 @@
     "source": "Microsoft Security",
     "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
-    "date": "2026-11-25",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-    "link": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-    "date": "2026-11-25",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
-    "link": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-    "date": "2026-11-25",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-    "link": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-    "date": "2026-11-25",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-    "link": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-    "date": "2026-11-25",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-    "link": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
     "date": "2026-11-25",
     "month": "2026-11"
   },
@@ -763,13 +777,6 @@
     "month": "2026-11"
   },
   {
-    "source": "Microsoft Security",
-    "title": "High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
-    "date": "2026-11-17",
-    "month": "2026-11"
-  },
-  {
     "source": "Cloudflare",
     "title": "Kitesurf is now open source",
     "link": "https://blog.cloudflare.com/kitesurf-open-source/",
@@ -823,13 +830,6 @@
     "title": "See the agents, set the terms: New visibility and control for personal agents",
     "link": "https://blog.cloudflare.com/personal-agents-visibility-control/",
     "date": "2026-11-04",
-    "month": "2026-11"
-  },
-  {
-    "source": "Cloudflare",
-    "title": "Introducing Zero Wire, a hub for investigating critical Internet vulnerabilities",
-    "link": "https://blog.cloudflare.com/zero-wire/",
-    "date": "2026-11-03",
     "month": "2026-11"
   },
   {
