@@ -1,5 +1,40 @@
 [
   {
+    "source": "The Hacker News",
+    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+    "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+    "date": "2026-12-05",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "The State of Cybersecurity in the Age of AI",
+    "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "date": "2026-12-05",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "date": "2026-12-05",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+    "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+    "date": "2026-12-05",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "date": "2026-12-05",
+    "month": "2026-12"
+  },
+  {
     "source": "ANSSI",
     "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
@@ -85,6 +120,13 @@
   },
   {
     "source": "The Hacker News",
+    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+    "date": "2026-12-04",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
     "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
     "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
     "date": "2026-12-04",
@@ -101,13 +143,6 @@
     "source": "The Hacker News",
     "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
     "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-    "date": "2026-12-04",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-    "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
     "date": "2026-12-04",
     "month": "2026-12"
   },
@@ -637,45 +672,10 @@
     "month": "2026-11"
   },
   {
-    "source": "The Hacker News",
-    "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-    "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-    "date": "2026-11-30",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-    "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-    "date": "2026-11-30",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-    "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-    "date": "2026-11-30",
-    "month": "2026-11"
-  },
-  {
     "source": "Microsoft Security",
     "title": "Defending against ARTEX with Microsoft Perception",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
     "date": "2026-11-29",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-    "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-    "date": "2026-11-28",
-    "month": "2026-11"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-    "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-    "date": "2026-11-27",
     "month": "2026-11"
   },
   {
