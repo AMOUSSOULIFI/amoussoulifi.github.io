@@ -1,6 +1,125 @@
 [
   {
     "source": "ANSSI",
+    "title": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
+    "date": "2026-12-08",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+    "date": "2026-12-08",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans Apereo CAS (08 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
+    "date": "2026-12-08",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans les produits Siemens (08 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
+    "date": "2026-12-08",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans les produits SAP (08 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
+    "date": "2026-12-08",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
+    "date": "2026-12-08",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans Google Android (08 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
+    "date": "2026-12-08",
+    "month": "2026-12"
+  },
+  {
+    "source": "Cloudflare",
+    "title": "Making sites using Cloudflare easier to find",
+    "link": "https://blog.cloudflare.com/ai-discovery/",
+    "date": "2026-12-08",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+    "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+    "date": "2026-12-08",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+    "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+    "date": "2026-12-08",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+    "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+    "date": "2026-12-08",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+    "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+    "date": "2026-12-08",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+    "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+    "date": "2026-12-08",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+    "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+    "date": "2026-12-08",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+    "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+    "date": "2026-12-08",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+    "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+    "date": "2026-12-08",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+    "date": "2026-12-08",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
     "title": "Bulletin d'actualité CERTFR-2026-ACT-051 (07 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
     "date": "2026-12-07",
@@ -456,55 +575,6 @@
   },
   {
     "source": "ANSSI",
-    "title": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
-    "date": "2026-12-02",
-    "month": "2026-12"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Vulnérabilité dans OpenOffice (02 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
-    "date": "2026-12-02",
-    "month": "2026-12"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
-    "date": "2026-12-02",
-    "month": "2026-12"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans les produits Elastic (02 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1659/",
-    "date": "2026-12-02",
-    "month": "2026-12"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans OpenSSL (02 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/",
-    "date": "2026-12-02",
-    "month": "2026-12"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans Mattermost Server (02 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1657/",
-    "date": "2026-12-02",
-    "month": "2026-12"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans Laravel (02 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1658/",
-    "date": "2026-12-02",
-    "month": "2026-12"
-  },
-  {
-    "source": "ANSSI",
     "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
     "date": "2026-12-02",
@@ -577,69 +647,6 @@
     "source": "Microsoft Security",
     "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
-    "date": "2026-12-01",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-    "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-    "date": "2026-12-01",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-    "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-    "date": "2026-12-01",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-    "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-    "date": "2026-12-01",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-    "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-    "date": "2026-12-01",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-    "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-    "date": "2026-12-01",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-    "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-    "date": "2026-12-01",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-    "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-    "date": "2026-12-01",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-    "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-    "date": "2026-12-01",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-    "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
     "date": "2026-12-01",
     "month": "2026-12"
   },
@@ -816,13 +823,6 @@
     "title": "Agents aren’t humans (but they kinda are)",
     "link": "https://blog.cloudflare.com/trusted-agent-delegation/",
     "date": "2026-11-05",
-    "month": "2026-11"
-  },
-  {
-    "source": "Cloudflare",
-    "title": "See the agents, set the terms: New visibility and control for personal agents",
-    "link": "https://blog.cloudflare.com/personal-agents-visibility-control/",
-    "date": "2026-11-04",
     "month": "2026-11"
   },
   {
