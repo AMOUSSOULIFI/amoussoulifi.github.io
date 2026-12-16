@@ -1,5 +1,117 @@
 [
   {
+    "source": "ANSSI",
+    "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
+    "date": "2026-12-16",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
+    "date": "2026-12-16",
+    "month": "2026-12"
+  },
+  {
+    "source": "Cloudflare",
+    "title": "A year in milliseconds: 2026 Radar Year in Review",
+    "link": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+    "date": "2026-12-16",
+    "month": "2026-12"
+  },
+  {
+    "source": "Cloudflare",
+    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+    "link": "https://blog.cloudflare.com/oidc-workers-bindings/",
+    "date": "2026-12-16",
+    "month": "2026-12"
+  },
+  {
+    "source": "Cloudflare",
+    "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+    "link": "https://blog.cloudflare.com/crawler-waste-freshness/",
+    "date": "2026-12-16",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+    "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+    "date": "2026-12-16",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+    "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+    "date": "2026-12-16",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+    "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+    "date": "2026-12-16",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+    "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+    "date": "2026-12-16",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Rebuild the planet",
+    "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
+    "date": "2026-12-16",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+    "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+    "date": "2026-12-16",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+    "date": "2026-12-16",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+    "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+    "date": "2026-12-16",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+    "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+    "date": "2026-12-16",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+    "date": "2026-12-16",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+    "date": "2026-12-15",
+    "month": "2026-12"
+  },
+  {
     "source": "Microsoft Security",
     "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
@@ -127,7 +239,7 @@
   },
   {
     "source": "The Hacker News",
-    "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+    "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
     "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
     "date": "2026-12-14",
     "month": "2026-12"
@@ -560,65 +672,9 @@
     "month": "2026-12"
   },
   {
-    "source": "The Hacker News",
-    "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
-    "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
-    "date": "2026-12-10",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-    "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-    "date": "2026-12-10",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-    "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-    "date": "2026-12-10",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-    "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-    "date": "2026-12-10",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-    "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-    "date": "2026-12-10",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-    "date": "2026-12-10",
-    "month": "2026-12"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
-    "date": "2026-12-09",
-    "month": "2026-12"
-  },
-  {
     "source": "ANSSI",
     "title": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
-    "date": "2026-12-09",
-    "month": "2026-12"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans Node.js (09 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
     "date": "2026-12-09",
     "month": "2026-12"
   },
@@ -647,20 +703,6 @@
     "source": "ANSSI",
     "title": "Vulnérabilité dans Microsoft Office (09 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
-    "date": "2026-12-09",
-    "month": "2026-12"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans les produits Adobe (09 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
-    "date": "2026-12-09",
-    "month": "2026-12"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
     "date": "2026-12-09",
     "month": "2026-12"
   },
@@ -703,34 +745,6 @@
     "source": "Cloudflare",
     "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
     "link": "https://blog.cloudflare.com/freedom-on-the-net/",
-    "date": "2026-12-09",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-    "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-    "date": "2026-12-09",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-    "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-    "date": "2026-12-09",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-    "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-    "date": "2026-12-09",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-    "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
     "date": "2026-12-09",
     "month": "2026-12"
   },
@@ -791,6 +805,13 @@
     "month": "2026-12"
   },
   {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
+    "date": "2026-11-25",
+    "month": "2026-11"
+  },
+  {
     "source": "Cloudflare",
     "title": "Introducing Search for Agents",
     "link": "https://blog.cloudflare.com/search-for-agents/",
@@ -812,30 +833,9 @@
     "month": "2026-11"
   },
   {
-    "source": "Cloudflare",
-    "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
-    "link": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
-    "date": "2026-11-20",
-    "month": "2026-11"
-  },
-  {
-    "source": "Cloudflare",
-    "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
-    "link": "https://blog.cloudflare.com/nginx2root/",
-    "date": "2026-11-20",
-    "month": "2026-11"
-  },
-  {
     "source": "ANSSI",
     "title": "Multiples vulnérabilités dans les produits Mitel (19 novembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/",
-    "date": "2026-11-19",
-    "month": "2026-11"
-  },
-  {
-    "source": "Cloudflare",
-    "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
-    "link": "https://blog.cloudflare.com/internet-traffic-2026-us-election/",
     "date": "2026-11-19",
     "month": "2026-11"
   }
