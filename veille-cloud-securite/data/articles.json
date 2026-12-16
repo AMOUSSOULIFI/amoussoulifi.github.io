@@ -1,5 +1,68 @@
 [
   {
+    "source": "Microsoft Security",
+    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+    "date": "2026-12-15",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+    "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+    "date": "2026-12-15",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+    "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+    "date": "2026-12-15",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+    "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+    "date": "2026-12-15",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+    "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+    "date": "2026-12-15",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+    "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+    "date": "2026-12-15",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+    "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+    "date": "2026-12-15",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+    "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+    "date": "2026-12-15",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+    "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+    "date": "2026-12-15",
+    "month": "2026-12"
+  },
+  {
     "source": "ANSSI",
     "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
@@ -672,62 +735,6 @@
     "month": "2026-12"
   },
   {
-    "source": "The Hacker News",
-    "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-    "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-    "date": "2026-12-09",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-    "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-    "date": "2026-12-09",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-    "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-    "date": "2026-12-09",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-    "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-    "date": "2026-12-09",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-    "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-    "date": "2026-12-09",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-    "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-    "date": "2026-12-09",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-    "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-    "date": "2026-12-09",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-    "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-    "date": "2026-12-09",
-    "month": "2026-12"
-  },
-  {
     "source": "Cloudflare",
     "title": "Making sites using Cloudflare easier to find",
     "link": "https://blog.cloudflare.com/ai-discovery/",
@@ -780,13 +787,6 @@
     "source": "Microsoft Security",
     "title": "Threat actors use AI-assisted framework to target Linux systems",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-    "date": "2026-12-01",
-    "month": "2026-12"
-  },
-  {
-    "source": "Microsoft Security",
-    "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
     "date": "2026-12-01",
     "month": "2026-12"
   },
