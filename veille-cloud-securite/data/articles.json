@@ -1,8 +1,78 @@
 [
   {
+    "source": "The Hacker News",
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "date": "2026-12-19",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "date": "2026-12-19",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "date": "2026-12-19",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+    "date": "2026-12-18",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Vulnérabilité dans Node.js (18 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+    "date": "2026-12-18",
+    "month": "2026-12"
+  },
+  {
     "source": "ANSSI",
     "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+    "date": "2026-12-18",
+    "month": "2026-12"
+  },
+  {
+    "source": "Cloudflare",
+    "title": "Observing BGP during an RPKI outage",
+    "link": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+    "date": "2026-12-18",
+    "month": "2026-12"
+  },
+  {
+    "source": "Microsoft Security",
+    "title": "Accelerating the transition to stronger cryptography",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+    "date": "2026-12-18",
+    "month": "2026-12"
+  },
+  {
+    "source": "Microsoft Security",
+    "title": "MDASH helps teams strengthen cryptography in source code",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+    "date": "2026-12-18",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+    "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+    "date": "2026-12-18",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
     "date": "2026-12-18",
     "month": "2026-12"
   },
@@ -455,41 +525,6 @@
     "month": "2026-12"
   },
   {
-    "source": "The Hacker News",
-    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-    "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-    "date": "2026-12-14",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-    "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-    "date": "2026-12-14",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-    "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-    "date": "2026-12-14",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-    "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-    "date": "2026-12-14",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-    "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-    "date": "2026-12-14",
-    "month": "2026-12"
-  },
-  {
     "source": "Microsoft Security",
     "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
@@ -659,13 +694,6 @@
   },
   {
     "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
-    "date": "2026-12-10",
-    "month": "2026-12"
-  },
-  {
-    "source": "ANSSI",
     "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
     "date": "2026-12-10",
@@ -682,13 +710,6 @@
     "source": "ANSSI",
     "title": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
-    "date": "2026-12-10",
-    "month": "2026-12"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans Xen (10 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
     "date": "2026-12-10",
     "month": "2026-12"
   },
@@ -777,20 +798,6 @@
     "month": "2026-12"
   },
   {
-    "source": "Microsoft Security",
-    "title": "What’s new in Microsoft Security: December 2026",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-    "date": "2026-12-03",
-    "month": "2026-12"
-  },
-  {
-    "source": "Microsoft Security",
-    "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
-    "date": "2026-12-03",
-    "month": "2026-12"
-  },
-  {
     "source": "Cloudflare",
     "title": "Varlock is joining Cloudflare",
     "link": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
@@ -823,13 +830,6 @@
     "title": "Probing DNS at Cloudflare",
     "link": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
     "date": "2026-11-23",
-    "month": "2026-11"
-  },
-  {
-    "source": "Cloudflare",
-    "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
-    "link": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
-    "date": "2026-11-20",
     "month": "2026-11"
   },
   {
