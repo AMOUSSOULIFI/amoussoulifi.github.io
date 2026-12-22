@@ -1,5 +1,61 @@
 [
   {
+    "source": "Microsoft Security",
+    "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+    "date": "2026-12-22",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+    "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+    "date": "2026-12-22",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+    "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+    "date": "2026-12-22",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+    "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+    "date": "2026-12-22",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+    "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+    "date": "2026-12-22",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "date": "2026-12-22",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "date": "2026-12-22",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+    "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+    "date": "2026-12-22",
+    "month": "2026-12"
+  },
+  {
     "source": "ANSSI",
     "title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
@@ -14,6 +70,41 @@
     "month": "2026-12"
   },
   {
+    "source": "Microsoft Security",
+    "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+    "date": "2026-12-21",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+    "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+    "date": "2026-12-21",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+    "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+    "date": "2026-12-21",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+    "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+    "date": "2026-12-21",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+    "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+    "date": "2026-12-21",
+    "month": "2026-12"
+  },
+  {
     "source": "The Hacker News",
     "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
     "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
@@ -22,7 +113,7 @@
   },
   {
     "source": "The Hacker News",
-    "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+    "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
     "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
     "date": "2026-12-21",
     "month": "2026-12"
@@ -413,69 +504,6 @@
     "month": "2026-12"
   },
   {
-    "source": "The Hacker News",
-    "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-    "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-    "date": "2026-12-16",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-    "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-    "date": "2026-12-16",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-    "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-    "date": "2026-12-16",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Rebuild the planet",
-    "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
-    "date": "2026-12-16",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-    "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-    "date": "2026-12-16",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-    "date": "2026-12-16",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-    "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-    "date": "2026-12-16",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-    "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-    "date": "2026-12-16",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-    "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-    "date": "2026-12-16",
-    "month": "2026-12"
-  },
-  {
     "source": "ANSSI",
     "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
@@ -486,20 +514,6 @@
     "source": "Microsoft Security",
     "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-    "date": "2026-12-15",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-    "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-    "date": "2026-12-15",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-    "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
     "date": "2026-12-15",
     "month": "2026-12"
   },
@@ -742,13 +756,6 @@
     "month": "2026-12"
   },
   {
-    "source": "Microsoft Security",
-    "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
-    "link": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
-    "date": "2026-12-10",
-    "month": "2026-12"
-  },
-  {
     "source": "ANSSI",
     "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
@@ -780,13 +787,6 @@
     "source": "Cloudflare",
     "title": "Making sites using Cloudflare easier to find",
     "link": "https://blog.cloudflare.com/ai-discovery/",
-    "date": "2026-12-08",
-    "month": "2026-12"
-  },
-  {
-    "source": "Microsoft Security",
-    "title": "ClickFix campaign targets crypto users with AI coding agent",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
     "date": "2026-12-08",
     "month": "2026-12"
   },
