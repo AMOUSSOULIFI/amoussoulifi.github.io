@@ -1,8 +1,57 @@
 [
   {
+    "source": "The Hacker News",
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "date": "2026-12-25",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "date": "2026-12-25",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "date": "2026-12-25",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "date": "2026-12-25",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "date": "2026-12-25",
+    "month": "2026-12"
+  },
+  {
     "source": "ANSSI",
     "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+    "date": "2026-12-24",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+    "date": "2026-12-24",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
     "date": "2026-12-24",
     "month": "2026-12"
   },
@@ -476,48 +525,6 @@
     "month": "2026-12"
   },
   {
-    "source": "The Hacker News",
-    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-    "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-    "date": "2026-12-18",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-    "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-    "date": "2026-12-18",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-    "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-    "date": "2026-12-18",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-    "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-    "date": "2026-12-18",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-    "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-    "date": "2026-12-18",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-    "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-    "date": "2026-12-18",
-    "month": "2026-12"
-  },
-  {
     "source": "ANSSI",
     "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
@@ -753,13 +760,6 @@
     "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
     "link": "https://blog.cloudflare.com/open-sourcing-infire/",
     "date": "2026-12-11",
-    "month": "2026-12"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
-    "date": "2026-12-10",
     "month": "2026-12"
   },
   {
