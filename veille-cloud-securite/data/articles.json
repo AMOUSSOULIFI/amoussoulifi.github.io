@@ -1,5 +1,75 @@
 [
   {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
+    "date": "2026-12-30",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Multiples vulnérabilités dans Meteor (30 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758/",
+    "date": "2026-12-30",
+    "month": "2026-12"
+  },
+  {
+    "source": "ANSSI",
+    "title": "Vulnérabilité dans Apache Perl (30 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1759/",
+    "date": "2026-12-30",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+    "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+    "date": "2026-12-30",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "date": "2026-12-30",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "date": "2026-12-30",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "date": "2026-12-30",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "date": "2026-12-29",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+    "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+    "date": "2026-12-29",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+    "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+    "date": "2026-12-29",
+    "month": "2026-12"
+  },
+  {
     "source": "The Hacker News",
     "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
     "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
@@ -22,7 +92,7 @@
   },
   {
     "source": "The Hacker News",
-    "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+    "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
     "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
     "date": "2026-12-29",
     "month": "2026-12"
@@ -378,55 +448,6 @@
     "month": "2026-12"
   },
   {
-    "source": "The Hacker News",
-    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-    "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-    "date": "2026-12-23",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-    "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-    "date": "2026-12-23",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-    "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-    "date": "2026-12-23",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-    "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-    "date": "2026-12-23",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-    "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-    "date": "2026-12-23",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Why Helpdesk Verification Has to Work Both Ways",
-    "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-    "date": "2026-12-23",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-    "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-    "date": "2026-12-23",
-    "month": "2026-12"
-  },
-  {
     "source": "ANSSI",
     "title": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
@@ -701,22 +722,8 @@
   },
   {
     "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
-    "date": "2026-12-11",
-    "month": "2026-12"
-  },
-  {
-    "source": "ANSSI",
     "title": "Multiples vulnérabilités dans les produits IBM (11 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
-    "date": "2026-12-11",
-    "month": "2026-12"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
     "date": "2026-12-11",
     "month": "2026-12"
   },
@@ -738,13 +745,6 @@
     "source": "ANSSI",
     "title": "Vulnérabilité dans Traefik (11 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
-    "date": "2026-12-11",
-    "month": "2026-12"
-  },
-  {
-    "source": "ANSSI",
-    "title": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
     "date": "2026-12-11",
     "month": "2026-12"
   },
