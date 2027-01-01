@@ -1,6 +1,69 @@
 [
   {
     "source": "The Hacker News",
+    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "date": "2027-01-01",
+    "month": "2027-01"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "date": "2027-01-01",
+    "month": "2027-01"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "date": "2027-01-01",
+    "month": "2027-01"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "date": "2027-01-01",
+    "month": "2027-01"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "date": "2027-01-01",
+    "month": "2027-01"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "date": "2027-01-01",
+    "month": "2027-01"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "date": "2027-01-01",
+    "month": "2027-01"
+  },
+  {
+    "source": "Microsoft Security",
+    "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+    "date": "2026-12-31",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "date": "2026-12-31",
+    "month": "2026-12"
+  },
+  {
+    "source": "The Hacker News",
     "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
     "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
     "date": "2026-12-31",
@@ -343,55 +406,6 @@
     "month": "2026-12"
   },
   {
-    "source": "The Hacker News",
-    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-    "date": "2026-12-25",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-    "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-    "date": "2026-12-25",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-    "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-    "date": "2026-12-25",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-    "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-    "date": "2026-12-25",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-    "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-    "date": "2026-12-25",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-    "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-    "date": "2026-12-25",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-    "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-    "date": "2026-12-25",
-    "month": "2026-12"
-  },
-  {
     "source": "ANSSI",
     "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
@@ -402,13 +416,6 @@
     "source": "ANSSI",
     "title": "[Màj] Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
-    "date": "2026-12-24",
-    "month": "2026-12"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-    "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
     "date": "2026-12-24",
     "month": "2026-12"
   },
@@ -661,13 +668,6 @@
     "source": "ANSSI",
     "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
-    "date": "2026-12-15",
-    "month": "2026-12"
-  },
-  {
-    "source": "Microsoft Security",
-    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
     "date": "2026-12-15",
     "month": "2026-12"
   },
